@@ -40,7 +40,7 @@ true_meaneps  = np.array([0.10, -0.05])
 # eta variance = 0.40 (22%) → GLS weights 1/sigma_eps^2 too small
 # → posterior eta collapses toward prior → sigma_eta severely underestimated.
 # [0.8, 0.3] gives epsilon ~40% of total, eta ~35% → identifiable.
-true_sigeps   = np.array([0.6,  0.2])
+true_sigeps   = np.array([0.8,  0.3])
 true_p        = np.array([0.25, 0.75])
 
 # ── Priors ────────────────────────────────────────────────────────────────────
